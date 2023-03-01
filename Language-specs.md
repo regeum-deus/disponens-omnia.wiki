@@ -18,11 +18,11 @@ group <name> {
 ### things
 things are just an object that can have properties wrappers for parameters such as structs or classes in other programming languages; although things are used much more than raw parameters in Tenetur bene. A thing is defined as so:
 ```
-Thing <relation <path>> <name> (
+Thing <relation <path>> <name> (<things>, <parameters>, <functions>) {
   <things>
   <parameters>
   <functions>
-)
+}
 ```
 _note: the order of things, parameters, and functions within a thing is arbitrary_
 
