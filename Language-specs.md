@@ -29,7 +29,9 @@ Thing reference <path>.<thing> <name>
 to declare a thing instance
 Thing instance <path>.<thing> <name>(<parameters and others>)
 ```
-references are similar to c++ references, the path that they are connected to cannot be a new thing and must be a thing instance. instances are just creating a clone of the thing, similar to classes.
+references are similar to c++ references, the path that they are connected to cannot be a new thing and must be a thing instance. 
+
+instances are just creating a clone of the thing, similar to classes.
 
 paths are written as:
 `<path to group>.<name of thing>`
