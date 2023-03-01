@@ -18,20 +18,19 @@ group <name> {
 ### things
 things are just an object that can have properties wrappers for parameters such as structs or classes in other programming languages; although things are used much more than raw parameters in Disponens omnia. A thing is defined as so:
 ```
-Thing <relation <path>> <name> (<things>, <parameters>, <functions>) {
+to declare a new thing:
+Thing <name> {
   <things>
   <parameters>
   <functions>
 }
+to declare a thing reference
+Thing reference <path>.<thing> <name>
+to declare a thing instance
+Thing instance <path>.<thing> <name>(<parameters and others>)
 ```
-_note: the order of things, parameters, and functions within a thing is arbitrary_
+references are similar to c++ references, the path that they are connected to cannot be a new thing and must be a thing instance. instances are just creating a clone of the thing, similar to classes.
 
-`<relation>` can be one of three states:
-```
-N/A: no relation has been inputted, create a new thing with name <name>
-reference: create a reference to a thing, similar to c++ references
-instance: create a thing with the default parameters of <path>
-```
 paths are written as:
 `<path to group>.<name of thing>`
 example:
