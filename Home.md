@@ -1,1 +1,1 @@
-Welcome to the tenetur_bene wiki!
+Welcome to the disponens omnia wiki!
